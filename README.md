@@ -188,3 +188,5 @@ of the platforms you operate on — review and comply with applicable policies.
 
 - [AsyncSSH](https://asyncssh.readthedocs.io) — asynchronous SSHv2 implementation
 - [pyngrok](https://pypi.org/project/pyngrok/) — ngrok tunnel management
+
+Author: **EterNullSec**

@@ -1,0 +1,12 @@
+{
+  "server": {
+    "listen_host": "127.0.0.1",
+    "listen_port": 8022,
+    "pubkey_file": "id_rsa.pub"
+  },
+  "ngrok": {
+    "auth_token": "INSERT_YOUR_AUTH_TOKEN",
+    "api_key": "INSERT_YOUR_API_KEY"
+  }
+}
+

@@ -1,0 +1,21 @@
+# SSH keys - NEVER commit these
+id_rsa
+id_rsa.pub
+
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+

@@ -1,0 +1,5 @@
+asyncssh>=2.13,<3.0
+pyngrok>=7.0,<8.0
+requests>=2.31
+PySocks>=1.7.1
+

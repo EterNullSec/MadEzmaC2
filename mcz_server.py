@@ -6,8 +6,6 @@ exposes it to the internet through an ngrok TCP tunnel. The operator
 connects back using the private key (id_rsa) and executes arbitrary
 commands via the AsyncSSH session channel.
 
-Inspired by CalfCrusher's MaccaroniC2 (https://github.com/CalfCrusher/MaccaroniC2).
-
 Usage:
     python3 mcz_server.py                 # start server + ngrok tunnel
     python3 mcz_server.py --no-tunnel     # local testing only (no ngrok)
@@ -160,7 +158,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
 
 
 

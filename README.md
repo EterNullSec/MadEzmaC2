@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="MadEzma C2 poster" width="700"/>
+</p>
+
 # MadEzma C2
 
 ```
@@ -12,8 +16,6 @@
 powerful [`AsyncSSH`](https://asyncssh.readthedocs.io) Python library (asynchronous
 client/server implementation of the SSHv2 protocol) with
 [`pyngrok`](https://pypi.org/project/pyngrok/) integration.
-
-It is inspired by [CalfCrusher's MaccaroniC2](https://github.com/CalfCrusher/MaccaroniC2).
 
 ## How it works
 
@@ -164,6 +166,9 @@ MadEzmaC2/
 ├── mcz_endpoints.py     # list active ngrok tunnels
 ├── mcz_keys.py          # SSH keypair generator
 ├── config.json          # central configuration template
+├── assets/
+│   ├── banner.png       # project poster
+│   └── IMG_2241.PNG     # poster source image
 ├── madezma/
 │   └── banner.py        # ASCII branding + ANSI console helpers
 └── requirements.txt
@@ -181,7 +186,5 @@ of the platforms you operate on — review and comply with applicable policies.
 
 ## Credits
 
-- [CalfCrusher / MaccaroniC2](https://github.com/CalfCrusher/MaccaroniC2) — original proof-of-concept this project is inspired by
 - [AsyncSSH](https://asyncssh.readthedocs.io) — asynchronous SSHv2 implementation
 - [pyngrok](https://pypi.org/project/pyngrok/) — ngrok tunnel management
-
